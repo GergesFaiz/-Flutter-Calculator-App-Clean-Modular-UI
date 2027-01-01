@@ -1,5 +1,7 @@
 # calculator
 
+![Calculator showcase](screenshots/showcase.png)
+
 A new Flutter project.
 
 ## Getting Started
